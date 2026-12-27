@@ -72,7 +72,7 @@ The physical layout might be:
 
 ## 4. Header
 
-The header should be exactly 8 bytes long.
+The header should be exactly 9 bytes long.
 
 |Field  |Offset|Size   |Description                  |
 |-------|------|-------|-----------------------------|
