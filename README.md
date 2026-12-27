@@ -14,6 +14,12 @@ A `.music` file stores:
 The format is application-independent and designed to be easy to read and write
 without depending on Meladio.
 
+## File Layout
+
+A `.music` file is laid out as a header, an asset index, and the asset data:
+
+![.music file layout](assets/file-layout.svg)
+
 See [specs/FORMAT.md](specs/FORMAT.md) for the full specification.
 
 ## Status
