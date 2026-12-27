@@ -1,2 +1,22 @@
 # music-format
-A container format for music, cover and lyrics file.
+
+A binary container format for a music track, its artwork, lyrics and metadata.
+
+## Overview
+
+A `.music` file stores:
+
+- One original audio stream, unchanged
+- Optional cover artwork
+- Optional synchronized lyrics
+- Optional descriptive metadata
+
+The format is application-independent and designed to be easy to read and write
+without depending on Meladio.
+
+See [specs/FORMAT.md](specs/FORMAT.md) for the full specification.
+
+## Status
+
+Version 1.0 is a draft. The repository also contains the beginnings of a Rust
+implementation.
