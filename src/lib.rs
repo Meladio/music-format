@@ -1,14 +1,13 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
-}
+/* Header
+ * Header is exactly 9 bytes.
+ * 5 byte magic number + 2 byte version number + 2 byte flags
+ */
+const MAGIC: &[u8; 5] = b"NUMTL";
 
-#[cfg(test)]
-mod tests {
-    use super::*;
+const VERSION_MAJOR: u8 = 1;
+const VERSION_MINOR: u8 = 0;
+// little-endian [major, minor]: 01 00 for 1.0.
+const VERSION: u16 = u16::from_le_bytes([VERSION_MAJOR, VERSION_MINOR]);
 
-    #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
-    }
-}
+const _: () = assert!(VERSION.to_le_bytes()[0] == VERSION_MAJOR);
+const _: () = assert!(VERSION.to_le_bytes()[1] == VERSION_MINOR);
