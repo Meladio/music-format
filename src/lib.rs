@@ -1,3 +1,7 @@
+// music-format — .music container format and metadata extraction
+// Copyright (c) 2026 Meladio project authors
+// SPDX-License-Identifier: Apache-2.0
+
 /* Header
  * Header is exactly 9 bytes.
  * 5 byte magic number + 2 byte version number + 2 byte flags
